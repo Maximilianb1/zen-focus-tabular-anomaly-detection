@@ -1,0 +1,7 @@
+# Lightweight CPU environment for rebuilding tables and testing core helpers.
+# Use requirements.txt for the paper's full experiment environment.
+numpy>=1.26,<3
+scipy>=1.11,<2
+scikit-learn>=1.6,<2
+requests>=2.31,<3
+pytest>=8,<10

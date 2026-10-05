@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying paper if you use ZEN, FOCUS, or these benchmark results."
+type: software
+title: "ZEN and FOCUS: Tabular Anomaly Detection"
+authors:
+  - family-names: Bershtman
+    given-names: Maximilian
+    affiliation: "Faculty of Electrical and Computer Engineering, Technion – Israel Institute of Technology"
+  - family-names: Cohen
+    given-names: Niv
+    affiliation: "Faculty of Electrical and Computer Engineering, Technion – Israel Institute of Technology"
+repository-code: "https://github.com/Maximilianb1/zen-focus-tabular-anomaly-detection"
+license: MIT
+keywords:
+  - anomaly detection
+  - tabular data
+  - prior-data fitted networks
+  - TabPFN
+preferred-citation:
+  type: unpublished
+  title: "Adapting Prior-Data Fitted Networks for Tabular Anomaly Detection"
+  authors:
+    - family-names: Bershtman
+      given-names: Maximilian
+    - family-names: Cohen
+      given-names: Niv
+  year: 2026
+  url: "https://github.com/Maximilianb1/zen-focus-tabular-anomaly-detection"
+  notes: "Preprint. An arXiv identifier will be added after announcement."

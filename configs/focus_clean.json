@@ -1,0 +1,18 @@
+{
+  "regime": "clean",
+  "_comment": "Clean regime (the complementary setting). The training block holds the fine-tune constants; 'readout' holds the member and scoring setting shared by ZEN and FOCUS; 'trust_lambda' is the strength of FOCUS's trust weights. The readout is the contaminated one without soft cleaning (lambda = 0): a clean reference set has nothing to clean. One neighbour count k = 50 serves both regimes.",
+  "optimizer": "adamw",
+  "lr": 0.001,
+  "batch_size": 32,
+  "weight_decay": 0.0,
+  "grad_clip": null,
+  "trainable_blocks": 12,
+  "trust_lambda": 0.5,
+  "readout": {
+    "m_cap": 500,
+    "k": 50,
+    "lambda": 0.0,
+    "bags": 5,
+    "alpha": 0.5
+  }
+}

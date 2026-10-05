@@ -1,0 +1,18 @@
+{
+  "regime": "noisy",
+  "_comment": "Contaminated regime (the paper's main setting). The training block holds the fine-tune constants; 'readout' holds the member and scoring setting shared by ZEN and FOCUS; 'trust_lambda' is the strength of FOCUS's trust weights (0 reproduces the plain fixed-center fine-tune). Everything else about the methods is fixed in code.",
+  "optimizer": "adamw",
+  "lr": 0.0001,
+  "batch_size": 16,
+  "weight_decay": 0.0,
+  "grad_clip": 0.01,
+  "trainable_blocks": 6,
+  "trust_lambda": 0.5,
+  "readout": {
+    "m_cap": 500,
+    "k": 50,
+    "lambda": 0.5,
+    "bags": 5,
+    "alpha": 0.5
+  }
+}

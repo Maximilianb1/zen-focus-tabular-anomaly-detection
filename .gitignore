@@ -1,0 +1,21 @@
+# Benchmark data is downloaded, never committed.
+# Root-anchored: an unanchored "data/" would also match adtabpfn/data/.
+/data/
+
+# Per-cell run outputs and regenerated tables.
+/results/cells/
+/results/paper_assets/
+
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+.venv/
+
+# Local credentials and editor settings.
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/

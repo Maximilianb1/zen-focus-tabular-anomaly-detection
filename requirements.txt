@@ -1,0 +1,20 @@
+# Exact versions of the environment that produced the reported numbers.
+# Python 3.11.15, CUDA 12.8, one NVIDIA A100-SXM4-80GB.
+#
+# torch is pinned to a CUDA 12.8 build. If your CUDA version differs, install
+# torch first from the wheel index that matches it, then install the rest:
+#   pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu<XXX>
+#   pip install -r requirements.txt
+
+tabpfn==8.1.0
+tabpfn-extensions==0.4.3
+torch==2.11.0
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.0
+pyod==3.6.1
+pandas==3.0.3
+requests==2.34.2
+
+# Test suite only.
+pytest==9.1.1
