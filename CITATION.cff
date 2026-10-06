@@ -18,12 +18,17 @@ keywords:
   - TabPFN
 preferred-citation:
   type: unpublished
-  title: "Adapting Prior-Data Fitted Networks for Tabular Anomaly Detection"
+  title: "Adapting prior-data fitted networks for tabular anomaly detection"
   authors:
     - family-names: Bershtman
       given-names: Maximilian
     - family-names: Cohen
       given-names: Niv
   year: 2026
-  url: "https://github.com/Maximilianb1/zen-focus-tabular-anomaly-detection"
-  notes: "Preprint. An arXiv identifier will be added after announcement."
+  date-published: 2026-10-05
+  doi: "10.48550/arXiv.2610.06693"
+  url: "https://arxiv.org/abs/2610.06693"
+  identifiers:
+    - type: other
+      value: "arXiv:2610.06693"
+  notes: "arXiv preprint. Under review at ICLR 2027."

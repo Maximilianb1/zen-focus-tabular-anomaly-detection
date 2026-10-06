@@ -1,12 +1,16 @@
 # ZEN and FOCUS: Tabular Anomaly Detection
 
-Official code for **Adapting Prior-Data Fitted Networks for Tabular Anomaly
-Detection**, by **Maximilian Bershtman and Niv Cohen**, Faculty of Electrical and
+Official code for **Adapting prior-data fitted networks for tabular anomaly
+detection**, by **Maximilian Bershtman and Niv Cohen**, Faculty of Electrical and
 Computer Engineering, Technion – Israel Institute of Technology, Haifa, Israel.
 
 Maintained by Maximilian Bershtman ([max.bershtman@gmail.com](mailto:max.bershtman@gmail.com)).
 Coauthor and research supervisor: Niv Cohen ([cohen.niv@gmail.com](mailto:cohen.niv@gmail.com)).
-The paper is a preprint under review; an arXiv identifier will be added when available.
+The paper is available as [arXiv:2610.06693](https://arxiv.org/abs/2610.06693)
+and is under review at ICLR 2027.
+
+[Read the paper](https://arxiv.org/abs/2610.06693) |
+[Download the PDF](https://arxiv.org/pdf/2610.06693)
 
 This repository implements the two methods the paper
 introduces, ZEN and FOCUS, every baseline the paper compares against, and the
@@ -301,16 +305,19 @@ smaller than `k + 2` the readout uses every other reference sample.
 
 ## Citation
 
-Use GitHub's **Cite this repository** button or the following entry. The arXiv
-identifier will be added after the preprint is announced.
+Use GitHub's **Cite this repository** button or the following entry to cite
+the [arXiv preprint](https://arxiv.org/abs/2610.06693).
 
 ```bibtex
-@unpublished{bershtman2026adapting,
-  title = {Adapting Prior-Data Fitted Networks for Tabular Anomaly Detection},
+@misc{bershtman2026adapting,
+  title = {Adapting prior-data fitted networks for tabular anomaly detection},
   author = {Bershtman, Maximilian and Cohen, Niv},
   year = {2026},
-  note = {Preprint},
-  url = {https://github.com/Maximilianb1/zen-focus-tabular-anomaly-detection}
+  eprint = {2610.06693},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.LG},
+  doi = {10.48550/arXiv.2610.06693},
+  url = {https://arxiv.org/abs/2610.06693}
 }
 ```
 
