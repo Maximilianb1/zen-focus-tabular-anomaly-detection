@@ -12,9 +12,9 @@ and is under review at ICLR 2027.
 [Read the paper](https://arxiv.org/abs/2610.06693) |
 [Download the PDF](https://arxiv.org/pdf/2610.06693)
 
-This repository implements the two methods the paper
-introduces, ZEN and FOCUS, every baseline the paper compares against, and the
-scripts that reproduce every table and every reported statistic.
+This repository implements ZEN, FOCUS, and the baselines documented below. It
+includes per-dataset benchmark results and scripts that regenerate tables and
+figure summaries from those results.
 
 ## What the code does
 
@@ -83,7 +83,7 @@ adtabpfn/
 configs/                  one file per regime: the fine-tune constants, the trust strength,
                           the readout setting (synthetic-row cap, k, lambda, members, alpha)
 scripts/                  one entry point per task, described below
-results/official/         per-dataset AUROC and AUPRC behind every number in the paper
+results/official/         released per-dataset AUROC and AUPRC results
 tests/                    the test suite
 ```
 
@@ -137,9 +137,9 @@ Each file is verified and written atomically, and existing files are skipped, so
 an interrupted download can simply be rerun. `--smoke` fetches only the two small
 datasets the smoke test below uses.
 
-## Reproducing the paper
+## Reproducing the released benchmark results
 
-### Every table, and every statistic the figures display
+### Regenerating tables and figure summaries
 
 No GPU, no model, no data:
 
@@ -147,11 +147,10 @@ No GPU, no model, no data:
 python scripts/build_paper_assets.py
 ```
 
-Reads `results/official/per_dataset_auroc.json`, which holds each method's
-per-dataset AUROC averaged over the five seeds, and writes the paper's tables
-and the numbers behind its figures to `results/paper_assets/`. Every headline
-value is asserted before anything is written, so a mismatch fails loudly.
-Expected console output ends with:
+Reads `results/official/per_dataset_auroc.json`, which holds the released
+per-dataset AUROC means, and writes tables and figure summaries to
+`results/paper_assets/`. The script checks headline values before writing any
+outputs. Expected console output ends with:
 
 ```
 contaminated ZEN: mean AUROC 79.68, mean rank 5.96 of 18; margins positive over 17/17 baselines, 17 significant
@@ -291,6 +290,11 @@ original pipeline.
 Datasets above 10,000 rows are subsampled to exactly 10,000 before splitting,
 drawing normal and anomalous rows separately and without replacement, which
 preserves the natural anomaly rate exactly and can never duplicate a row.
+
+In the clean regime, the loader draws only normal rows for the reference set.
+It targets 70% of all rows after subsampling and reduces that target in
+10-percentage-point steps if needed to leave normal rows for testing. The test
+set contains the remaining normal rows and all anomalies.
 
 ZEN and FOCUS read a fixed 200-column subset on the three datasets wider than
 200 columns, because past that width the TabPFN library switches to an internal
